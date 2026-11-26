@@ -1,54 +1,92 @@
-# 👋 Hey! I am Carmelo ☺️
+# 👋 Hey, I'm Carmelo!
 
-**Frontend & Mobile Developer** | Passionate about building scalable architectures and intuitive user experiences. Currently focusing on **Java, Cloud** and **Full-stack** ecosystems.
+**Java Developer in Training | Backend & Cloud Development | React Native | TypeScript | FinTech & Secure Systems**
 
 ---
 
 ### 🧠 About Me
 
-I am a **self-taught developer** who thrives on the challenge of turning complex problems into clean, modular code. While my journey began with Java, I've spent the last few years mastering the React ecosystem.
+I'm a developer with a background in **React Native and TypeScript**, currently expanding my expertise into **Java backend development and cloud technologies**.
 
-- 🏗️ **Architecture First**: Moving beyond "just making it work" to building reusable, modular components.
-- 📱 **Mobile Excellence**: Crafting high-performance cross-platform apps with **React Native & Expo**.
-- 🔌 **Backend Integration**: Bridging the gap with **Supabase**, **PostgreSQL**, and **Node.js**.
-- 🎨 **User-Centric Design**: Creating interfaces that are as functional as they are beautiful.
+I enjoy understanding how systems work behind the interface: database architecture, persistence, application design, and the reliability of data flows.
+
+Currently studying Java Development with a focus on Cloud Technologies at **JENSEN Yrkeshögskola** in Sweden.
+
+- ☕ **Backend Development:** Java, OOP, SOLID principles, Hibernate and JPA.
+- 🗄️ **Database Architecture:** PostgreSQL, MongoDB, SQL and data persistence.
+- 📱 **Mobile Development:** React Native, Expo and TypeScript.
+- 🔐 **System Reliability:** Transaction processing, ACID principles and data integrity.
+- 🏗️ **Software Architecture:** Modular design, separation of concerns and maintainable code.
 
 ---
 
 ### 🛠️ Tech Stack
 
-| Category | Tools |
+| Category | Technologies |
 | :--- | :--- |
-| **Frontend** | `React`, `TypeScript`, `JavaScript (ES6+)` |
-| **Mobile** | `React Native`, `Expo`, `Expo Router` |
-| **Styling** | `TailwindCSS`, `Native Wind`, `Styled Components`, `Sass`, `Bootstrap` |
-| **Backend & DB** | `Node.js`, `Express`, `Supabase`, `PostgreSQL`, `MongoDB` |
-| **DevOps & Tools** | `Docker`, `Git`, `VS Code`, `Postman` |
+| **Languages** | `Java`, `TypeScript`, `JavaScript` |
+| **Backend** | `Hibernate`, `JPA`, `Node.js`, `Express` |
+| **Databases** | `PostgreSQL`, `MongoDB`, `Supabase` |
+| **Mobile & Frontend** | `React Native`, `Expo`, `React` |
+| **DevOps & Tools** | `Docker`, `Git`, `IntelliJ IDEA`, `Postman`, `DBeaver` |
 
 ---
 
-### 🚀 Featured Project: ShiftMate
+### 🚀 Featured Projects
 
-Currently building **ShiftMate**, a professional management tool for workers and managers.
-- **Stack**: React Native (Expo), TypeScript, Supabase, Java.
-- **Architecture**: Atomic component structure and custom hooks for scalable state management.
-- **Highlights**: Modular UI, real-time database syncing, and role-based access control.
+#### 💳 ReconFlow
+**Java | Hibernate | PostgreSQL**
+
+A transaction reconciliation tool inspired by real-world banking and FinTech workflows.
+
+- Comparing payment and accounting records.
+- Identifying missing transactions and amount discrepancies.
+- Implementing transactional persistence and ACID principles.
+- Exploring data integrity and financial reconciliation workflows.
+
+[View Repository](https://github.com/Carmelo85S/reconflow)
+
+#### 🎮 Pokémon Battler
+**Java | JPA | Hibernate | PostgreSQL | MongoDB**
+
+A Java-based Pokémon battle application exploring object-oriented programming and multi-database architecture.
+
+- Object-oriented design, inheritance and polymorphism.
+- Relational persistence using PostgreSQL and Hibernate.
+- MongoDB for battle history and statistics.
+- Polyglot persistence with different databases serving different purposes.
+
+[View Repository](https://github.com/Carmelo85S/Pokemon-battler)
+
+#### 📱 ShiftMate
+**React Native | Expo | TypeScript | Supabase**
+
+A hospitality management application connecting workers and managers.
+
+- Cross-platform mobile development.
+- Modular component architecture and custom hooks.
+- Supabase integration and role-based access control.
+- Real-time data synchronization.
 
 ---
 
-### 🎯 2026 Goals
+### 🎯 Current Focus
 
-- [ ] **Mastering Clean Architecture**: Implementing SOLID principles in mobile environments.
-- [ ] **Full-Stack Growth**: Deepening knowledge of server-side logic and DB optimization.
-- [ ] **Open Source**: Contributing to the React Native community.
+- [ ] Deepening my Java and Spring Boot knowledge.
+- [ ] Building backend applications with maintainable architecture.
+- [ ] Exploring cloud infrastructure and deployment.
+- [ ] Improving database design and performance.
+- [ ] Preparing for my LIA internship in autumn 2027.
 
 ---
 
 ### 🤝 Let's Connect!
 
-I’m always open to discussing **architecture**, **UI/UX**, or **potential collaborations**. Feel free to explore my repos and reach out!
+Interested in **Java development, backend architecture, FinTech, cloud technologies and secure systems**.
 
-[![LinkedIn](https://www.linkedin.com/in/carmelo-salis/)]
+Feel free to explore my repositories or connect with me on LinkedIn.
+
+[LinkedIn](https://www.linkedin.com/in/carmelo-salis/)
 
 ---
 
